@@ -1,0 +1,11 @@
+{
+  "name": "shortform-skills",
+  "owner": { "name": "pkdpkd123123-cpu" },
+  "plugins": [
+    {
+      "name": "shortform-skills",
+      "source": "./",
+      "description": "Claude skills for short-form video creators: hook analysis, title card reading, script structuring and reel breakdowns."
+    }
+  ]
+}

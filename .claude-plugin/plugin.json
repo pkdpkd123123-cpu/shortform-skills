@@ -1,0 +1,10 @@
+{
+  "name": "shortform-skills",
+  "version": "0.1.0",
+  "description": "Claude skills for short-form video creators: hook analysis, on-screen title card reading, script structuring and reel breakdowns.",
+  "author": { "name": "pkdpkd123123-cpu" },
+  "homepage": "https://github.com/pkdpkd123123-cpu/shortform-skills",
+  "repository": "https://github.com/pkdpkd123123-cpu/shortform-skills",
+  "license": "MIT",
+  "keywords": ["content", "short-form", "reels", "tiktok", "youtube-shorts", "hooks", "creators"]
+}
